@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "author": "SmartFan Project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -124.5, "left": -91.8, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 246.4,
+      "left": -32.8,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-relay-module", "id": "relay1", "top": 96.2, "left": 144, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 21.6,
+      "left": -180.6,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "ledAlert",
+      "top": -109.2,
+      "left": 99.8,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -15.8,
+      "left": 95.15,
+      "rotate": 270,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "motor1",
+      "top": 15.6,
+      "left": 301.4,
+      "attrs": { "color": "blue", "label": "DC Motor (Kipas)" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 119.15,
+      "left": 307.2,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:SDA", "esp:D15", "green", [ "v0" ] ],
+    [ "lcd1:SDA", "esp:D21", "blue", [ "h0" ] ],
+    [ "lcd1:SCL", "esp:D22", "purple", [ "h0" ] ],
+    [ "relay1:IN", "esp:D26", "orange", [ "h0" ] ],
+    [ "bz1:2", "esp:D27", "gold", [ "h0" ] ],
+    [ "esp:D4", "r1:1", "green", [ "h0" ] ],
+    [ "r1:2", "ledAlert:A", "green", [ "h0" ] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v0" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v0" ] ],
+    [ "lcd1:GND", "esp:GND.1", "black", [ "h-19.2", "v-124.8" ] ],
+    [ "lcd1:VCC", "esp:5V", "red", [ "h-19.2", "v-95.9" ] ],
+    [ "lcd1:SDA", "esp:21", "green", [ "h-19.2", "v-67", "h172.8", "v-124.8" ] ],
+    [ "esp:22", "lcd1:SCL", "green", [ "h24.04", "v182.4", "h-172.8", "v76.8" ] ],
+    [ "relay1:VCC", "esp:5V", "red", [ "h-19.2", "v115.2", "h-172.8", "v-28.8" ] ],
+    [ "relay1:GND", "esp:GND.3", "black", [ "h-19.2", "v-38.8" ] ],
+    [ "relay1:IN", "esp:26", "green", [ "h-19.2", "v95.8", "h-172.8", "v-115.2" ] ],
+    [ "bz1:2", "esp:27", "green", [ "v0" ] ],
+    [ "bz1:1", "esp:GND.1", "black", [ "v0" ] ],
+    [ "esp:4", "r1:1", "green", [ "h24.04", "v-163.2" ] ],
+    [ "ledAlert:C", "esp:GND.3", "black", [ "v153.6", "h0.4" ] ],
+    [
+      "esp:5V",
+      "relay1:COM",
+      "red",
+      [ "h-52.61", "v28.8", "h172.8", "v-144", "h153.6", "v38.4" ]
+    ],
+    [ "r2:1", "relay1:NO", "green", [ "v0" ] ],
+    [ "motor1:A", "r2:2", "green", [ "v9.6", "h38.4" ] ],
+    [ "esp:GND.3", "motor1:C", "black", [ "h196.84" ] ],
+    [ "dht1:SDA", "esp:15", "green", [ "v9.6", "h182.5", "v172.8" ] ]
+  ],
+  "dependencies": {}
+}
