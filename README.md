@@ -4,7 +4,7 @@
  
 **Kelompok 01 — UAS Embedded System** (proyek *Smart Fan*, disimulasikan di Wokwi)
  
-📄 Laporan lengkap: ([Laporan_Progres_Kel_1.docx](https://github.com/DFORCE0178/kelompok-01-Sistem-Kontrol-Kipas-Pendingin-Berbasis-ESP32-dan-DHT22/tree/b8ac5aca22b78ff385605bf34de5727d13dcc2ef/Laporan))
+📄 Laporan lengkap: ([Laporan_Progres_Kel_1.docx](sha256:19fc7794e4920078fbacceb61fb7dd98bf1e1aacd5cf4f4675c757ecc0845fae))
 
 ## Tujuan Alat
 
