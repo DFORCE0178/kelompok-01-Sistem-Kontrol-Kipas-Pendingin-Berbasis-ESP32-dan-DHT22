@@ -60,7 +60,7 @@ LED biru berlabel "DC Motor (Kipas)" mewakili kipas.
 ## Cara Menjalankan
 
 1. Buka [Wokwi](https://wokwi.com) dan buat proyek ESP32 baru.
-2. Salin kode program Code.
+2. Salin kode program [Code](https://github.com/DFORCE0178/kelompok-01-Sistem-Kontrol-Kipas-Pendingin-Berbasis-ESP32-dan-DHT22/tree/391b8dbc0d83f471628a26bd74eabf94b8c189dd/Code).
 3. Tambahkan library **DHT sensor library** dan **LiquidCrystal I2C** lewat Library Manager.
 4. Tambahkan komponen, lalu sambungkan sesuai tabel sambungan.
 5. Tekan **Start Simulation** dan buka Serial Monitor (115200 baud).
