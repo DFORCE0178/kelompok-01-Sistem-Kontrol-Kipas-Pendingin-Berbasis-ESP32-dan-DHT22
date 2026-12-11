@@ -78,7 +78,7 @@ Hasil simulasi di Serial Monitor:
 
 Pada 46,9 °C, LED biru (kipas) menyala, indikator relay aktif, dan buzzer berbunyi.
 
-![Hasil simulasi pada suhu 46,9 °C](images/hasil-simulasi.png)
+![Hasil simulasi pada suhu 46,9 °C](image/hasil-simulasi.png)
 
 Ketiga nilai di atas berada di luar rentang 28–30 °C, sehingga penahanan status oleh hysteresis masih perlu diuji dengan skenario berikut (kolom hasil aktual belum diisi):
 
