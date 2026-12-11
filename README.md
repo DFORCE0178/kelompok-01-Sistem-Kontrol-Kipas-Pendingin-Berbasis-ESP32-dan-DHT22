@@ -4,7 +4,7 @@
  
 **Kelompok 01 — UAS Embedded System** (proyek *Smart Fan*, disimulasikan di Wokwi)
  
-📄 Laporan lengkap: ([Laporan_Progres_Kel_1.docx](sha256:19fc7794e4920078fbacceb61fb7dd98bf1e1aacd5cf4f4675c757ecc0845fae))
+📄 Laporan lengkap: (sha256:19fc7794e4920078fbacceb61fb7dd98bf1e1aacd5cf4f4675c757ecc0845fae)
 
 ## Tujuan Alat
 
