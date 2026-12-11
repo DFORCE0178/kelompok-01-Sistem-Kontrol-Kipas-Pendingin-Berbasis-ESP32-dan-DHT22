@@ -1,3 +1,4 @@
+<p align="center"><img src="image/banner.png" width="100%"></p>
 # SMART FAN 
 Sistem Kontrol Kipas Pendingin Berbasis ESP32 dan DHT22
 
