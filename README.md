@@ -1,8 +1,10 @@
 <p align="center"><img src="image/banner.jpeg" width="100%"></p>
 
-Sistem Kontrol Kipas Pendingin Berbasis ESP32 dan DHT22
-
-**Kelompok 01 — UAS Embedded System** 
+# Sistem Kontrol Kipas Pendingin Berbasis ESP32 dan DHT22
+ 
+**Kelompok 01 — UAS Embedded System** (proyek *Smart Fan*, disimulasikan di Wokwi)
+ 
+📄 Laporan lengkap: [Laporan_Progres_Kel_1.docx](Laporan_Progres_Kel_1.docx)
 
 ## Tujuan Alat
 
