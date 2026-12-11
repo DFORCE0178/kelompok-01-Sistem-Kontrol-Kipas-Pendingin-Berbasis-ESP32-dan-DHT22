@@ -52,7 +52,7 @@ Di antara 28,0 °C dan 30,0 °C status kipas dipertahankan (ON tetap ON, OFF tet
 
 ## Gambar Rangkaian
 
-![Gambar rangkaian Smart Fan](images/rangkaian.png)
+![Gambar rangkaian Smart Fan](image/rangkaian.png)
 
 LED biru berlabel "DC Motor (Kipas)" mewakili kipas.
 
