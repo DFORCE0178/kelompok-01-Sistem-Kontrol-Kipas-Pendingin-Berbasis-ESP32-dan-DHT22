@@ -4,8 +4,6 @@
  
 **Kelompok 01 — UAS Embedded System** (proyek *Smart Fan*, disimulasikan di Wokwi)
  
-📄 Laporan lengkap: (sha256:19fc7794e4920078fbacceb61fb7dd98bf1e1aacd5cf4f4675c757ecc0845fae)
-
 ## Tujuan Alat
 
 Alat ini menyalakan dan mematikan kipas secara otomatis sesuai suhu, serta menampilkan kondisinya lewat LCD, LED, dan buzzer. Tujuannya:
