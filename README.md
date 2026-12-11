@@ -1,5 +1,5 @@
 <p align="center"><img src="image/banner.jpeg" width="100%"></p>
-# SMART FAN 
+
 Sistem Kontrol Kipas Pendingin Berbasis ESP32 dan DHT22
 
 **Kelompok 01 — UAS Embedded System** 
